@@ -21,15 +21,13 @@ function AddTask({ onAddTaskSubmit }) {
       />
       <button
         onClick={() => {
-          if(!title.trim() || !description.trim()){
-            return alert("Prencha o Título e a Descrição da tarefa")
+          if (!title.trim() || !description.trim()) {
+            return alert("Prencha o Título e a Descrição da tarefa");
           }
-            onAddTaskSubmit(title, description);
-            setTitle("");    
-            setDescription("");
-
-        }
-        }
+          onAddTaskSubmit(title, description);
+          setTitle("");
+          setDescription("");
+        }}
         className="bg-slate-500 text-white px-4 py-2 rounded-md font-medium"
       >
         Adicionar
