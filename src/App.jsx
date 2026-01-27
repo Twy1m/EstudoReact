@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import AddTask from "./components/AddTask";
-import Tasks from "./components/task";
+import Tasks from "./components/Task";
 import { v4 } from "uuid";
 import js from "@eslint/js";
 
